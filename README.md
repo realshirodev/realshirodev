@@ -74,9 +74,6 @@ Me apasiona construir **mecánicas y sistemas de videojuegos**, **herramientas d
   <a href="https://www.youtube.com/@shiro_dev" target="_blank">
     <img src="https://img.shields.io/badge/YouTube-shiro__dev-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube shiro_dev" />
   </a>
-  <a href="https://www.youtube.com/@shirogame2025" target="_blank">
-    <img src="https://img.shields.io/badge/YouTube-shirolive-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube shirolive" />
-  </a>
   <a href="https://www.instagram.com/realshirodev/" target="_blank">
     <img src="https://img.shields.io/badge/Instagram-@realshirodev-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
   </a>
