@@ -81,3 +81,5 @@ Me apasiona construir **mecánicas y sistemas de videojuegos**, **herramientas d
     <img src="https://img.shields.io/badge/TikTok-@realshirodev-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok" />
   </a>
 </p>
+
+https://www.blendkit.com/?query=author_id:2497036
