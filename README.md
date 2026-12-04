@@ -82,4 +82,4 @@ Me apasiona construir **mecánicas y sistemas de videojuegos**, **herramientas d
   </a>
 </p>
 
-https://www.blendkit.com/?query=author_id:2497036
+blendkit-qtym46ly
